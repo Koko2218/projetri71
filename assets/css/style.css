@@ -1,0 +1,189 @@
+@font-face{
+    font-family:"mapolice" ; 
+    src: url("fonts/mapolice.otf")format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    .logo {
+        width:100px;
+        img{
+            width: 150px;
+        }       
+    }
+ }
+
+ .background {
+    background: url('/images/ma.png') center/ cover no-repeat                  ;
+    padding: 40px;
+    min-height:100vh ;
+    
+}
+
+
+ 
+a{
+    text-decoration:none;
+    color:rgb(4, 7, 40);
+    font-family:"mapolice", sans-serif;
+
+}
+
+
+    
+
+.landing-page{
+    display: flex;
+    justify-content: center;
+    margin-tp: -90px;
+    margin-let: 70px;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.big-title {
+    color:rgb(8, 18, 68) ;
+    font-size: 50px;
+    font-weight: 800;
+    margin: 0 0 20px 0;
+    margin-eft: -100px; ;
+    font-family:"mapolice", sans-serif;
+    text-align: center;
+  
+}
+    
+
+
+
+nav ul {
+    display:flex;
+    list-style: none;
+    margin-left: 0;
+    gap:30px;
+    padding: 0;
+    
+
+}
+
+
+.box {
+    border: 30px sold white;
+    background-color: white;
+    border-radius: 20px;
+    opacity: 0.7;
+    padding: 40px 80px;
+    margin-lft: 50px;
+    margin-riht: -200px;
+    wdth: 400%;
+    max-width: 1100px;
+    box-shadow: 0 20px 40px ;
+    font-family:"mapolice", sans-serif ;
+    font-size: larger;
+
+}
+
+
+
+@media (max-width : 768px) {
+    header{
+        flex-direction: column;
+        gap:20px;
+    }
+
+
+.big-title {
+    font-size: 36px;
+}
+.box{
+    padding: 20px;
+}
+}
+
+.third-title {
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    text-align: center;
+    margin-top: 20px;
+    font-family: "mapolice", sans-serif;
+}
+
+.HTML {
+    background: url('/images/html.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0%;
+    height: 130vh;
+    padding:1%;
+    
+}
+   
+
+.img-html2 {
+    position: relative;
+    top: -180px;
+    left: 140px;
+    width: 400px;
+}
+
+.balisehtml{
+    border: 10px solid white;
+    background-color: white;
+    opacity: 0.7;
+    border-radius: 20px;
+    padding: 20px;
+    width: 35%;
+    position: relative;
+    top: 100%;
+    right: 200px;
+    margin-top: 200px;
+    font-family:"mapolice",sans-serif;
+}
+
+.fleche{
+    position: absolute;
+    left: 23%;
+    width: 500px;
+
+}
+
+.structure {
+    position: relative;
+    right: -60%;
+    bottom: 130px;
+    width: -300%;
+}
+
+.codage {
+    position: relative;
+    left: -200px;
+    bottom: -120px;
+    width: 400px;
+}
+.fleche2 {
+    position: relative;
+    bottom: -230px;
+    left: 10%;
+    width: 500px;
+    max-width: 100%;
+    height: -30px;
+   
+}
+
+.fleche3{
+    position: relative;
+    left: -370px;
+    margin-bottom: -500px;
+    width: 500px;
+    
+}
